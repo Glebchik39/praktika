@@ -1,0 +1,30 @@
+.FIO {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 500px;
+    height: 500px;
+    background: rgb(124, 80, 226);
+    margin-top: 100px;
+    border-radius: 10px;
+    box-shadow: 1px 10px 10px black;
+}
+
+.Container2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+
+.img2 {
+    width: 300px;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+
+
+.FIO>strong {
+    margin-top: 50px;
+}
